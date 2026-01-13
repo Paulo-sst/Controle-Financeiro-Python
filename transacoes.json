@@ -1,0 +1,12 @@
+[
+  {
+    "tipo": "entrada",
+    "descricao": "Mercadoria de peças ",
+    "valor": "5000"
+  },
+  {
+    "tipo": "saida",
+    "descricao": "Venda de Peças Vw Tera",
+    "valor": "3500"
+  }
+]
